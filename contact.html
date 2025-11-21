@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Jeryl Orilo</title>
+
+<style>
+/* ---------------------
+   Global Reset
+---------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ---------------------
+   Header / Navbar
+---------------------- */
+.site-header {
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.brand .accent {
+    color: #6d9eff;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.main-nav a {
+    color: #cfcfcf;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: white;
+}
+
+/* Hamburger button for small screens */
+#nav-toggle-contact {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: #6d9eff;
+    cursor: pointer;
+}
+
+/* ---------------------
+   Main Content
+---------------------- */
+.content {
+    margin-top: 4rem;
+    background: rgba(255,255,255,0.05);
+    padding: 2rem;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(14px);
+    animation: fadeUp 1s ease;
+}
+
+.content h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.content h2, .content h3 {
+    color: #6d9eff;
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.content p {
+    color: #d1d1d1;
+    margin-bottom: 1rem;
+}
+
+/* Contact card */
+.contact-card {
+    background: rgba(255,255,255,0.03);
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+    margin-top: 1rem;
+}
+
+/* Form styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+label {
+    font-weight: 600;
+    color: #cfcfcf;
+}
+
+input, textarea {
+    padding: 0.8rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color: #f5f5f5;
+    font-size: 1rem;
+    transition: 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #6d9eff;
+    background: rgba(255,255,255,0.08);
+}
+
+button.btn {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    background: #6d9eff;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button.btn:hover {
+    background: #a8c4ff;
+}
+
+/* Links in credentials */
+.contact-card a {
+    color: #6d9eff;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: #a8c4ff;
+}
+
+/* ---------------------
+   Footer
+---------------------- */
+.site-footer {
+    margin-top: 5rem;
+    padding: 2rem 0;
+    text-align: center;
+    color: #bfbfbf;
+}
+
+.site-footer a {
+    color: #6d9eff;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #a8c4ff;
+}
+
+/* ---------------------
+   Animations
+---------------------- */
+@keyframes fadeUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ---------------------
+   Responsive
+---------------------- */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        display: none;
+    }
+
+    #nav-toggle-contact {
+        display: block;
+    }
+
+    .main-nav.active ul {
+        display: flex;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html">Orilo<span class="accent">.</span></a>
+<button id="nav-toggle-contact" aria-expanded="false" aria-controls="main-nav-contact" aria-label="Toggle navigation">☰</button>
+<nav id="main-nav-contact" class="main-nav" role="navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="childhood.html">Childhood</a></li>
+<li><a href="education.html">Education</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="aspirations.html">Aspirations</a></li>
+<li><a href="contact.html" aria-current="page">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<article class="content">
+<h1>Contact</h1>
+<p>If you'd like to reach me, use the details below or send a quick message using the contact form. I try to respond within a few days.</p>
+
+<section class="card contact-card">
+<h2>Credentials</h2>
+<ul>
+<li><strong>Email:</strong> <a href="mailto:jeyl.orilo2005@gmail.com">jeyl.orilo2005@gmail.com</a></li>
+<li><strong>Phone:</strong> <a href="tel:+254758606343">+254 758 606 343</a></li>
+<li><strong>Instagram:</strong> <a href="https://instagram.com/orilo254" target="_blank" rel="noopener">@orilo254</a></li>
+<li><strong>github</strong> <a href="https://github.com/Orilo444/Hexis-prototype">github</a></li>
+</ul>
+
+<h3>Send a message</h3>
+<form id="contact-form" novalidate>
+<label for="name">Name</label>
+<input id="name" name="name" type="text" required minlength="2" placeholder="Your name">
+
+<label for="email">Email</label>
+<input id="email" name="email" type="email" required placeholder="your@email.com">
+
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="5" required minlength="10" placeholder="Write a short message..."></textarea>
+
+<button type="submit" class="btn">Send</button>
+<p id="form-status" class="muted small" aria-live="polite"></p>
+</form>
+</section>
+
+</article>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p><a href="index.html">Back to Home</a></p>
+</div>
+</footer>
+
+<script>
+const navToggle = document.getElementById('nav-toggle-contact');
+const nav = document.getElementById('main-nav-contact');
+
+navToggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+    navToggle.setAttribute('aria-expanded', !expanded);
+});
+</script>
+
+</body>
+</html>

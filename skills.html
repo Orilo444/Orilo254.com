@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills — Jeryl Orilo</title>
+
+<style>
+/* ---------------------
+   Global Reset
+---------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ---------------------
+   Header / Navbar
+---------------------- */
+.site-header {
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.brand .accent {
+    color: #6d9eff;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.main-nav a {
+    color: #cfcfcf;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: white;
+}
+
+/* Hamburger button for small screens */
+#nav-toggle-s {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: #6d9eff;
+    cursor: pointer;
+}
+
+/* ---------------------
+   Main Content
+---------------------- */
+.content {
+    margin-top: 4rem;
+    background: rgba(255,255,255,0.05);
+    padding: 2rem;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(14px);
+    animation: fadeUp 1s ease;
+}
+
+.content h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.content h2 {
+    font-size: 1.6rem;
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+    color: #6d9eff;
+}
+
+.content ul {
+    margin-left: 1.2rem;
+    list-style: disc;
+    color: #d1d1d1;
+}
+
+.content p {
+    margin-bottom: 1rem;
+    color: #d1d1d1;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: #6d9eff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.link:hover {
+    color: #a8c4ff;
+}
+
+/* ---------------------
+   Footer
+---------------------- */
+.site-footer {
+    margin-top: 5rem;
+    padding: 2rem 0;
+    text-align: center;
+    color: #bfbfbf;
+}
+
+.site-footer a {
+    color: #6d9eff;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #a8c4ff;
+}
+
+/* ---------------------
+   Animations
+---------------------- */
+@keyframes fadeUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ---------------------
+   Responsive
+---------------------- */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        display: none;
+    }
+
+    #nav-toggle-s {
+        display: block;
+    }
+
+    .main-nav.active ul {
+        display: flex;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html">Orilo<span class="accent">.</span></a>
+<button id="nav-toggle-s" aria-expanded="false" aria-controls="main-nav-s" aria-label="Toggle navigation">☰</button>
+<nav id="main-nav-s" class="main-nav" role="navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="childhood.html">Childhood</a></li>
+<li><a href="education.html">Education</a></li>
+<li><a href="skills.html" aria-current="page">Skills</a></li>
+<li><a href="aspirations.html">Aspirations</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<article class="content">
+<h1>Skills & Talents</h1>
+
+<section>
+<h2>Technical Skills</h2>
+<ul>
+<li><strong>C++</strong> — main programming language for systems and game logic</li>
+<li>C (basics), Assembly (introductory/reverse-engineering)</li>
+<li>Understanding of networking concepts and systems</li>
+<li>Basic web technologies (HTML, CSS, JavaScript)</li>
+</ul>
+</section>
+
+<section>
+<h2>Creative & Physical Skills</h2>
+<ul>
+<li>Digital drawing & illustration (portfolio on Instagram)</li>
+<li>Calisthenics — body-weight training and discipline</li>
+<li>Quick problem solving and hands-on electronics tinkering</li>
+</ul>
+</section>
+
+<section>
+<h2>Hobbies</h2>
+<p>Karting, watching anime, playing games, road trips, exploring new tech.</p>
+<a href="aspirations.html" class="link">Next: Future Aspirations →</a>
+</section>
+</article>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p><a href="index.html">Back to Home</a></p>
+</div>
+</footer>
+
+<script>
+const navToggle = document.getElementById('nav-toggle-s');
+const nav = document.getElementById('main-nav-s');
+
+navToggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+    navToggle.setAttribute('aria-expanded', !expanded);
+});
+</script>
+
+</body>
+</html>

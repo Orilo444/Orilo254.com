@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education — Jeryl Orilo</title>
+
+<style>
+/* ---------------------
+   Global Reset
+---------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ---------------------
+   Header / Navbar
+---------------------- */
+.site-header {
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.brand .accent {
+    color: #6d9eff;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.main-nav a {
+    color: #cfcfcf;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: white;
+}
+
+/* Hamburger button for small screens */
+#nav-toggle-e {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: #6d9eff;
+    cursor: pointer;
+}
+
+/* ---------------------
+   Main Content
+---------------------- */
+.content {
+    margin-top: 4rem;
+    background: rgba(255,255,255,0.05);
+    padding: 2rem;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(14px);
+    animation: fadeUp 1s ease;
+}
+
+.content h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.content h2 {
+    font-size: 1.6rem;
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+    color: #6d9eff;
+}
+
+.content p {
+    margin-bottom: 1rem;
+    color: #d1d1d1;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: #6d9eff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.link:hover {
+    color: #a8c4ff;
+}
+
+/* Timeline style (optional styling for sections) */
+.timeline section {
+    padding-left: 1rem;
+    border-left: 3px solid rgba(109,158,255,0.6);
+    margin-bottom: 2rem;
+}
+
+/* ---------------------
+   Footer
+---------------------- */
+.site-footer {
+    margin-top: 5rem;
+    padding: 2rem 0;
+    text-align: center;
+    color: #bfbfbf;
+}
+
+.site-footer a {
+    color: #6d9eff;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #a8c4ff;
+}
+
+/* ---------------------
+   Animations
+---------------------- */
+@keyframes fadeUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ---------------------
+   Responsive
+---------------------- */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        display: none;
+    }
+
+    #nav-toggle-e {
+        display: block;
+    }
+
+    .main-nav.active ul {
+        display: flex;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html">Orilo<span class="accent">.</span></a>
+<button id="nav-toggle-e" aria-expanded="false" aria-controls="main-nav-e" aria-label="Toggle navigation">☰</button>
+<nav id="main-nav-e" class="main-nav" role="navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="childhood.html">Childhood</a></li>
+<li><a href="education.html" aria-current="page">Education</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="aspirations.html">Aspirations</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<article class="content timeline">
+<h1>Education</h1>
+
+<section>
+<h2>Tassia School — Primary</h2>
+<p>I attended <strong>Tassia School</strong> in Embakasi, Nairobi. It was where my interest in science and electronics first took hold and where I consistently performed well in science subjects.</p>
+</section>
+
+<section>
+<h2>Lang'ata Secondary School</h2>
+<p>At Lang'ata, I joined the <strong>St. John’s Club</strong> and played handball for a period. These activities helped me cooperate with others and build discipline.</p>
+</section>
+
+<section>
+<h2>Zetech University — Diploma (Information Technology)</h2>
+<p>I completed a 2-year diploma in Information Technology where I gained a solid understanding of computer networking and practical tech skills. I also participated in technology clubs and met peers who were passionate about game development.</p>
+</section>
+
+<section>
+<h2>Bachelor of Science — Computer Science (Ongoing)</h2>
+<p>Currently pursuing a bachelor’s degree in Computer Science. I am learning low-level computer concepts, networking, and system internals. This has deepened my technical knowledge and helped me build better systems for game development.</p>
+</section>
+
+<a href="skills.html" class="link">Next: Skills & Talents →</a>
+</article>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p><a href="index.html">Back to Home</a></p>
+</div>
+</footer>
+
+<script>
+const navToggle = document.getElementById('nav-toggle-e');
+const nav = document.getElementById('main-nav-e');
+
+navToggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+    navToggle.setAttribute('aria-expanded', !expanded);
+});
+</script>
+
+</body>
+</html>
